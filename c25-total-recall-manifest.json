@@ -1,0 +1,25 @@
+{
+  "repo": "Constellation25/build-agentic-software-w-coral-os-agents",
+  "stack": [
+    ".md(8)",
+    ".gif(7)",
+    ".json(4)",
+    ".xml(4)"
+  ],
+  "what_it_does": "build-agentic-software-w-coral-os-agents",
+  "file_count": 40,
+  "gh_pages_url": "https://constellation25.github.io/build-agentic-software-w-coral-os-agents/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/adding-custom-agents.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/connecting-with-coral-studio.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/docker-guide.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/guide-list.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/orchestration-registry.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/running-coral-server.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/sessions.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/build-agentic-software-w-coral-os-agents/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/build-agentic-software-w-coral-os-agents/adding-custom-agents.md"
+  ],
+  "synced_at": "2026-12-21T21:12:42.810910"
+}
